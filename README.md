@@ -5,6 +5,11 @@ Seleção de exercícios que resolvi no Curso em Vídeo (Gustavo Guanabara).
 Os exercícios estão numerados do mais básico ao mais complexo, para mostrar minha evolução nos estudos.
 
 ## 01 - Calculadora de multa
-Pergunta a velocidade do carro e verifica se passou de 70 km/h. Se passou, calcula uma multa de R$7 por km/h excedente. Caso contrário, mostra uma mensagem de direção segura.
+Pergunta a velocidade do carro e calcula uma multa de R$7 por km/h acima de 70 km/h.
 
-**O que pratiquei:** conversão para `float`, condicional `if`/`else`, cálculo e formatação com f-string.
+**O que pratiquei:** entrada de dados, `float`, `if`/`else` e f-string.
+
+## 02 - Formas de pagamento
+Calcula o valor de uma compra conforme a forma de pagamento, com descontos, parcelamento ou juros.
+
+**O que pratiquei:** menu de opções, `if`/`elif`, entrada de dados e porcentagens.
