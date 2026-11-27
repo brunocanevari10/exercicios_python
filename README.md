@@ -28,3 +28,8 @@ Verifica se um número é primo, contando seus divisores e destacando-os em azul
 Sorteia um valor de dado para quatro jogadores e mostra o ranking do maior para o menor.
 
 **O que pratiquei:** dicionários, `randint`, `sleep`, `sorted` com `itemgetter`, `enumerate` e cores no terminal.
+
+## 06 - Maior e menor valor
+Lê cinco números e mostra o maior, o menor e as posições em que aparecem.
+
+**O que pratiquei:** listas, laço `for`, `append`, `enumerate` e comparação de valores sem `max()` e `min()`.
