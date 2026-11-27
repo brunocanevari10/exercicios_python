@@ -33,3 +33,8 @@ Sorteia um valor de dado para quatro jogadores e mostra o ranking do maior para 
 Lê cinco números e mostra o maior, o menor e as posições em que aparecem.
 
 **O que pratiquei:** listas, laço `for`, `append`, `enumerate` e comparação de valores sem `max()` e `min()`.
+
+## 07 - Jogo de adivinhação
+O computador sorteia um número de 1 a 10 e dá dicas até o jogador acertar, contando as tentativas.
+
+**O que pratiquei:** laço `while`, variável de controle, contador, `randint`, `sleep` e condicionais.
