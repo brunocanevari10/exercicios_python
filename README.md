@@ -23,3 +23,8 @@ Jogo de pedra, papel e tesoura contra o computador, que faz uma escolha aleatór
 Verifica se um número é primo, contando seus divisores e destacando-os em azul.
 
 **O que pratiquei:** laço `for`, `range`, operador `%`, contador, condicionais e cores no terminal.
+
+## 05 - Jogo dos dados
+Sorteia um valor de dado para quatro jogadores e mostra o ranking do maior para o menor.
+
+**O que pratiquei:** dicionários, `randint`, `sleep`, `sorted` com `itemgetter`, `enumerate` e cores no terminal.
