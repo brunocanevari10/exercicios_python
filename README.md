@@ -18,3 +18,8 @@ Calcula o valor de uma compra conforme a forma de pagamento, com descontos, parc
 Jogo de pedra, papel e tesoura contra o computador, que faz uma escolha aleatória.
 
 **O que pratiquei:** tuplas, `randint`, `sleep`, condicionais aninhadas e cores no terminal.
+
+## 04 - Número primo
+Verifica se um número é primo, contando seus divisores e destacando-os em azul.
+
+**O que pratiquei:** laço `for`, `range`, operador `%`, contador, condicionais e cores no terminal.
