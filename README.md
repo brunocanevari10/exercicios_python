@@ -13,3 +13,8 @@ Pergunta a velocidade do carro e calcula uma multa de R$7 por km/h acima de 70 k
 Calcula o valor de uma compra conforme a forma de pagamento, com descontos, parcelamento ou juros.
 
 **O que pratiquei:** menu de opções, `if`/`elif`, entrada de dados e porcentagens.
+
+## 03 - Jokenpô
+Jogo de pedra, papel e tesoura contra o computador, que faz uma escolha aleatória.
+
+**O que pratiquei:** tuplas, `randint`, `sleep`, condicionais aninhadas e cores no terminal.
