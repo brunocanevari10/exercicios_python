@@ -48,3 +48,8 @@ Lê dois números e oferece um menu para somar, multiplicar, mostrar o maior, in
 Simula um saque e calcula quantas cédulas de cada valor serão entregues.
 
 **O que pratiquei:** laço `while True`, `break`, contadores, condicionais e formatação de texto.
+
+## 10 - Contador personalizado
+Conta de um número até outro, em ordem crescente ou decrescente, com o passo escolhido.
+
+**O que pratiquei:** funções, parâmetros, docstring, laço `while`, condicionais e `sleep`.
