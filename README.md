@@ -38,3 +38,8 @@ Lê cinco números e mostra o maior, o menor e as posições em que aparecem.
 O computador sorteia um número de 1 a 10 e dá dicas até o jogador acertar, contando as tentativas.
 
 **O que pratiquei:** laço `while`, variável de controle, contador, `randint`, `sleep` e condicionais.
+
+## 08 - Menu de operações
+Lê dois números e oferece um menu para somar, multiplicar, mostrar o maior, informar novos números ou sair.
+
+**O que pratiquei:** laço `while`, menu interativo, `if`/`elif`/`else`, operações matemáticas e tratamento de opção inválida.
