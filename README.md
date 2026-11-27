@@ -53,3 +53,8 @@ Simula um saque e calcula quantas cédulas de cada valor serão entregues.
 Conta de um número até outro, em ordem crescente ou decrescente, com o passo escolhido.
 
 **O que pratiquei:** funções, parâmetros, docstring, laço `while`, condicionais e `sleep`.
+
+## 11 - Cadastro de pessoas
+Cadastra e lista pessoas, salvando os dados em arquivo. [Ver detalhes](cadastro_pessoas/)
+
+**O que pratiquei:** pacotes, arquivos, validações e tratamento de erros.
