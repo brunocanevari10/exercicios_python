@@ -43,3 +43,8 @@ O computador sorteia um número de 1 a 10 e dá dicas até o jogador acertar, co
 Lê dois números e oferece um menu para somar, multiplicar, mostrar o maior, informar novos números ou sair.
 
 **O que pratiquei:** laço `while`, menu interativo, `if`/`elif`/`else`, operações matemáticas e tratamento de opção inválida.
+
+## 09 - Caixa eletrônico
+Simula um saque e calcula quantas cédulas de cada valor serão entregues.
+
+**O que pratiquei:** laço `while True`, `break`, contadores, condicionais e formatação de texto.
